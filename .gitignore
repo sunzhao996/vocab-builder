@@ -22,3 +22,6 @@ Thumbs.db
 
 # Temp scripts (keep these out of version control)
 backend/scripts/
+backend/data/*.json
+frontend/src/views/DifficultStudy.vue
+backend/create_files.py
